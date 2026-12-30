@@ -1,1 +1,1 @@
-# WindMillMSAdAdapter-spm
+# WindMillMSAdAdapter
